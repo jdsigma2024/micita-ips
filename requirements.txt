@@ -9,6 +9,6 @@ aiofiles==0.6.0
 PyJWT==1.7.1
 PyYAML==5.3
 requests==2.25.0
-urllib3==1.26.4
+urllib3==2.8.0
 reportlab==3.5.67
 Pillow==8.1.0
